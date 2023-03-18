@@ -11,12 +11,12 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 
 ## KintoneAppRepository
 
-### getCurrentAppId
+### `getCurrentAppId()`
 現在のアプリのAppIdを取得する。
 * 引数　：　無し
 * 戻り値　：　`AppId`
 
-### getCurrentApp
+### `getCurrentApp(preview)`
 現在のアプリ情報を取得する。
 * 引数
 
