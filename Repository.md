@@ -10,6 +10,14 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 |  KintonePluginConfigRepository  | kintoneプラグインの設定情報に対する操作 |
 
 ## KintoneAppRepository
-|  メソッド  |  引数  | 戻り値 | 説明 |
+
+### getCurrentAppId
+* 引数
+
+### getCurrentApp
+* 引数
+
+|  変数名  |  型  | デフォルト| 説明 |
 | ---- | ---- | ---- | ---- |
-|  getCurrentAppId  |  | AppId | 現在のアプリIDを取得 |
+|  preview  | boolean | false | 動作テスト環境を対象とするか |
+
