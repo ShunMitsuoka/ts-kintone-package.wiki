@@ -12,7 +12,8 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 ## KintoneAppRepository
 
 ### getCurrentAppId
-* 引数
+* 引数　：　無し
+* 戻り値　：　AppId
 
 ### getCurrentApp
 * 引数
@@ -21,3 +22,4 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 | ---- | ---- | ---- | ---- |
 |  preview  | boolean | false | 動作テスト環境を対象とするか |
 
+* 戻り値　：　Promise<KintoneApp>
