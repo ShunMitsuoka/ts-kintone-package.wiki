@@ -16,12 +16,23 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 * 引数　：　無し
 * 戻り値　：　`AppId`
 
-### `getCurrentApp(preview)`
+### `getCurrentApp(preview : boolean = false)`
 現在のアプリ情報を取得する。
 * 引数
 
 |  変数名  |  型  | デフォルト| 説明 |
 | ---- | ---- | ---- | ---- |
+|  `preview`  | boolean | false | 動作テスト環境を対象とするか |
+
+* 戻り値　：　`Promise<KintoneApp>`
+
+### `getByAppId(appId: AppId, preview : boolean = false)`
+対象idのアプリ情報を取得する。
+* 引数
+
+|  変数名  |  型  | デフォルト| 説明 |
+| ---- | ---- | ---- | ---- |
+|  `appId`  | AppId | | 取得したいアプリのappId |
 |  `preview`  | boolean | false | 動作テスト環境を対象とするか |
 
 * 戻り値　：　`Promise<KintoneApp>`
