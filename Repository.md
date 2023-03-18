@@ -9,7 +9,7 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 |  KintoneUserRepository  |  kintoneユーザーに対する操作 |
 |  KintonePluginConfigRepository  | kintoneプラグインの設定情報に対する操作 |
 
-## KintoneAppRepository
+## kintoneアプリ情報：KintoneAppRepository
 
 ### `getCurrentAppId()`
 現在のアプリのAppIdを取得する。
