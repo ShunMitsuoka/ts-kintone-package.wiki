@@ -13,13 +13,13 @@ kintoneで用意されているapiに関して、以下のRepositoryが対応し
 
 ### getCurrentAppId
 * 引数　：　無し
-* 戻り値　：　AppId
+* 戻り値　：　`AppId`
 
 ### getCurrentApp
 * 引数
 
 |  変数名  |  型  | デフォルト| 説明 |
 | ---- | ---- | ---- | ---- |
-|  preview  | boolean | false | 動作テスト環境を対象とするか |
+|  `preview`  | boolean | false | 動作テスト環境を対象とするか |
 
-* 戻り値　：　Promise<KintoneApp>
+* 戻り値　：　`Promise<KintoneApp>`
