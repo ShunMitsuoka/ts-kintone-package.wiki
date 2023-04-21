@@ -2,14 +2,14 @@ ts-kintone-packageのドキュメントです。
 
 以下を参照ください。
 
-## Kintone Object
+## kintone Object
 
 ### アプリ関連
-|  オブジェクト  |  説明  |
-| ---- | ---- |
-|  AppId  |  KintoneアプリId |
-|  KintoneApp  |  Kintoneアプリ |
-|  KintoneDeployStatus  |  Kintoneアプリ更新状態 |
+|  オブジェクト  |  説明  |  |
+| ---- | ---- | ---- |
+|  AppId  |  kintoneアプリId | [[テキスト|AppId]] |
+|  KintoneApp  |  kintoneアプリ |
+|  KintoneDeployStatus  |  kintoneアプリ更新状態 |
 
 ### フィールド関連
 |  オブジェクト  |  説明  |
