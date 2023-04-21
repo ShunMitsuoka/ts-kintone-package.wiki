@@ -7,7 +7,7 @@ ts-kintone-packageのドキュメントです。
 ### アプリ関連
 |  オブジェクト  |  説明  |  |
 | ---- | ---- | ---- |
-|  AppId  |  kintoneアプリId | [[テキスト|AppId]] |
+|  AppId  |  kintoneアプリId | [詳細](https://github.com/ShunMitsuoka/ts-kintone-package/wiki/AppId) |
 |  KintoneApp  |  kintoneアプリ |
 |  KintoneDeployStatus  |  kintoneアプリ更新状態 |
 
